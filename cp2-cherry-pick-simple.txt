@@ -1,0 +1,12 @@
+7e199c5 (HEAD -> main) HOTFIX: corrige error crítico en login
+de8582e Crea versión 1.0 de la app
+9a9f3f8 (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit
+Versión 1.0 de la aplicación.
+Funcionalidad A: en desarrollo
+Funcionalidad B: en desarrollo
+HOTFIX: corrige error crítico en login
+
+##EXPLICACIÓN
+
+Permite aplicar rápidamente un hotfix en otra rama sin traer otros cambios innecesarios.

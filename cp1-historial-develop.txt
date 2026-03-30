@@ -1,0 +1,6 @@
+9842a62 (HEAD -> develop) HOTFIX: corrige error crítico en login  #lo quiero cherry pickear
+a361f4e Añade funcionalidad B en develop
+2ebd87e Añade funcionalidad A en develop
+de8582e (main) Crea versión 1.0 de la app
+9a9f3f8 (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit

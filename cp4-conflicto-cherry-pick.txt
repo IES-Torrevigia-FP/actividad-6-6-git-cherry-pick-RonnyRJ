@@ -1,0 +1,9 @@
+Auto-merging app.txt
+CONFLICT (content): Merge conflict in app.txt
+error: could not apply 0c6bb93... Modifica de nuevo la zona del hotfix en develop
+
+##CONFLICTO
+
+Eliminar los marcadores de conflicto.
+Marcar el archivo como resuelto
+Continuar el cherry‑pick

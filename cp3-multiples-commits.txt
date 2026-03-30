@@ -1,0 +1,14 @@
+e841140 (HEAD -> test) Añade funcionalidad B en develop
+7e199c5 (main) HOTFIX: corrige error crítico en login
+de8582e Crea versión 1.0 de la app
+9a9f3f8 (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit
+Versión 1.0 de la aplicación.
+Funcionalidad A: en desarrollo
+Funcionalidad B: en desarrollo
+HOTFIX: corrige error crítico en login
+
+
+##EXPLICACIÓN
+Merge - integra toda la rama, con todos sus commits y cambios.
+Cherry-pick - aplica solo commits específicos, sin traer todo lo demás.
